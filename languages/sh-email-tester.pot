@@ -1,0 +1,117 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: SH Email Tester 1.0.0\n"
+"POT-Creation-Date: 2026-01-16 09:47+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Codex\n"
+
+#: sh-email-tester.php:109
+#: sh-email-tester.php:110
+#: sh-email-tester.php:135
+#: sh-email-tester.php:183
+msgid "Test Email"
+msgstr ""
+
+#: sh-email-tester.php:118
+#: sh-email-tester.php:119
+#: sh-email-tester.php:397
+msgid "Email Logs"
+msgstr ""
+
+#: sh-email-tester.php:154
+msgid "Please enter a valid email address."
+msgstr ""
+
+#. translators: %s: Site name.
+#: sh-email-tester.php:160
+msgid "This is a test email sent from %s."
+msgstr ""
+
+#: sh-email-tester.php:169
+msgid "Email has been sent."
+msgstr ""
+
+#: sh-email-tester.php:174
+msgid "Email could not be sent."
+msgstr ""
+
+#: sh-email-tester.php:184
+msgid "Send a quick message to confirm your mail setup is working."
+msgstr ""
+
+#: sh-email-tester.php:196
+#: sh-email-tester.php:412
+msgid "To"
+msgstr ""
+
+#: sh-email-tester.php:199
+msgid "Enter the recipient email address."
+msgstr ""
+
+#: sh-email-tester.php:203
+#: sh-email-tester.php:413
+msgid "Subject"
+msgstr ""
+
+#: sh-email-tester.php:206
+msgid "Optional subject line for the test email."
+msgstr ""
+
+#: sh-email-tester.php:211
+msgid "Send Test Email"
+msgstr ""
+
+#: sh-email-tester.php:271
+msgid "Email log table not found. Deactivate and reactivate the plugin to create it."
+msgstr ""
+
+#: sh-email-tester.php:403
+msgid "Search emails..."
+msgstr ""
+
+#: sh-email-tester.php:404
+msgid "Search"
+msgstr ""
+
+#: sh-email-tester.php:411
+msgid "Time"
+msgstr ""
+
+#: sh-email-tester.php:414
+msgid "Body"
+msgstr ""
+
+#: sh-email-tester.php:415
+msgid "Status"
+msgstr ""
+
+#: sh-email-tester.php:431
+msgid "View"
+msgstr ""
+
+#: sh-email-tester.php:437
+msgid "No logs found."
+msgstr ""
+
+#: sh-email-tester.php:450
+msgid "&laquo;"
+msgstr ""
+
+#: sh-email-tester.php:451
+msgid "&raquo;"
+msgstr ""
+
+#: sh-email-tester.php:466
+msgid "Email Body"
+msgstr ""
+
+#: sh-email-tester.php:467
+msgid "Close"
+msgstr ""
+
